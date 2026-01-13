@@ -1,0 +1,7 @@
+{
+  "name": "BharatPOS - Unified Grocery & Restaurant Solution",
+  "description": "A comprehensive Point of Sale system tailored for Indian SMEs, supporting both Grocery and Restaurant modes with GST calculation, stock management, and AI-powered sales insights.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
